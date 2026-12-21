@@ -138,22 +138,26 @@ fieldset input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3
 /* 申請流程圖 */
 #steps h2{margin-bottom:6px}
 .hint{margin-bottom:30px}
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);row-gap:26px}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr)}
 .flow>li{display:contents}
-.node{position:relative;grid-row:1;font:inherit;color:inherit;background:none;border:0;padding:0 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:14px}
+.node{position:relative;grid-row:1;font:inherit;color:inherit;background:none;border:0;padding:16px 6px 22px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:14px}
 .pic{display:grid;place-items:center;width:116px;height:116px;border-radius:50%;background:var(--p-sky);transition:transform .2s,background .2s}
 .pic svg{width:84px;height:62px;overflow:visible}
 .flow>li:nth-child(3n+2) .pic{background:var(--p-mint)}
 .flow>li:nth-child(3n) .pic{background:var(--p-pink)}
 .node:hover .pic{transform:translateY(-5px)}
-.flow>li .node[aria-expanded=true] .pic{background:var(--sun);transform:scale(1.06)}
+.node[aria-expanded=true]{background:var(--p-sun);border-radius:28px 28px 0 0}
+.flow>li .node[aria-expanded=true] .pic{background:var(--sun);transform:none}
 .label{line-height:1.45}
 .label b{display:block;font-size:18px}
 .branch{display:inline-block;margin-top:6px;padding:2px 12px;border-radius:99px;background:#ffd0c4;font-size:15px}
-.flow>li:not(:last-child) .node::before{content:"";position:absolute;top:56px;left:calc(50% + 64px);width:calc(100% - 138px);height:5px;border-radius:3px;background:var(--cyan)}
-.flow>li:not(:last-child) .node::after{content:"";position:absolute;top:49px;left:calc(150% - 80px);border:solid transparent;border-width:9.5px 0 9.5px 14px;border-left-color:var(--cyan)}
+.flow>li:not(:last-child) .node::before{content:"";position:absolute;z-index:1;top:72px;left:calc(50% + 64px);width:calc(100% - 138px);height:5px;border-radius:3px;background:var(--cyan)}
+.flow>li:not(:last-child) .node::after{content:"";position:absolute;z-index:1;top:65px;left:calc(150% - 80px);border:solid transparent;border-width:9.5px 0 9.5px 14px;border-left-color:var(--cyan)}
 .detail{grid-column:1/-1;grid-row:2;background:var(--p-sun);border-radius:28px;padding:30px 36px}
-.detail:not([hidden]){animation:pop .35s}
+.flow>li:first-child .detail{border-top-left-radius:0}
+.flow>li:last-child .detail{border-top-right-radius:0}
+.detail:not([hidden])>*{animation:reveal .3s}
+@keyframes reveal{from{opacity:0;transform:translateY(-8px)}}
 .detail h3{font-size:26px}
 .detail ul{margin:12px 0 0;padding-inline-start:24px}
 .detail li::marker{color:#c5300f}
@@ -304,14 +308,15 @@ body:has(dialog[open]){overflow:hidden}
   .flow{display:block}
   .flow>li{display:block;position:relative;padding-bottom:26px}
   .flow>li:last-child{padding-bottom:0}
-  .node{flex-direction:row;width:100%;text-align:start;gap:18px;padding:0}
+  .node{flex-direction:row;width:100%;text-align:start;gap:18px;padding:10px 14px}
+  .node[aria-expanded=true]{border-radius:24px 24px 0 0}
   .pic{width:84px;height:84px;flex-shrink:0}
   .pic svg{width:62px;height:46px}
   .label b{font-size:20px}
   .flow>li:not(:last-child) .node::before,.flow>li:not(:last-child) .node::after{content:none}
-  .flow>li:not(:last-child)::before{content:"";position:absolute;left:39px;top:88px;bottom:12px;width:5px;border-radius:3px;background:var(--cyan)}
-  .flow>li:not(:last-child)::after{content:"";position:absolute;left:32px;bottom:3px;border:solid transparent;border-width:14px 9.5px 0;border-top-color:var(--cyan)}
-  .detail{position:relative;z-index:1;margin-top:14px;padding:22px}
+  .flow>li:not(:last-child)::before{content:"";position:absolute;left:54px;top:98px;bottom:12px;width:5px;border-radius:3px;background:var(--cyan)}
+  .flow>li:not(:last-child)::after{content:"";position:absolute;left:47px;bottom:3px;border:solid transparent;border-width:14px 9.5px 0;border-top-color:var(--cyan)}
+  .detail,.flow>li:first-child .detail,.flow>li:last-child .detail{position:relative;z-index:1;padding:10px 22px 24px;border-radius:0 0 24px 24px}
   .detail h3{font-size:22px}
   .pens{grid-template-columns:1fr}
 }
