@@ -193,7 +193,7 @@ select{font:inherit;padding:11px 18px;border:3px solid var(--cyan);border-radius
 .tel:hover{text-decoration:underline}
 address{font-style:normal;font-size:16px;margin-top:6px}
 
-.helper{display:grid;grid-template-columns:110px 1fr auto;gap:28px;align-items:center;margin-top:28px;padding:26px 32px;background:#fff;border-radius:28px;scroll-margin-top:20px}
+.helper{display:grid;grid-template-columns:110px 1fr auto;gap:28px;align-items:center;margin-bottom:32px;padding:26px 32px;background:#fff;border-radius:28px;scroll-margin-top:20px}
 .helper svg{display:block;width:100%}
 .helper p{margin-top:4px}
 .contact .tel{display:block}
