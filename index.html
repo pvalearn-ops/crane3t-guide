@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>未滿3公噸載人吊車檢查申請說明</title>
+<meta name="description" content="吊升荷重未滿三公噸、具有搭乘設備供乘載或吊升人員之移動式起重機，自115年12月23日起須檢查合格才能使用。適用對象、應備文件、費用與各縣市送件窗口。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2329b0ef'/%3E%3Cpath d='M7 25 25 9' stroke='%23ffcf33' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#main">未滿3公噸載人吊車檢查申請</a>
+    <nav aria-label="頁面導覽">
+      <a href="#news">新制重點</a>
+      <a href="#check">適用對象</a>
+      <a href="#video">試驗影片</a>
+      <a href="#steps">申請步驟</a>
+      <a href="#docs">應備文件</a>
+      <a href="#fee">費用</a>
+      <a href="#office">送件窗口</a>
+      <a href="#faq">常見問題</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero">
+  <svg class="sky" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <g id="cloud" fill="#fff"><circle cx="40" cy="40" r="26"/><circle cx="76" cy="28" r="34"/><circle cx="116" cy="42" r="25"/><rect x="18" y="38" width="122" height="29" rx="14.5"/></g>
+    </defs>
+    <g transform="translate(860 92)">
+      <g class="rays" stroke="#ffcf33" stroke-width="9" stroke-linecap="round"><path d="M0-66v-20M0 66v20M-66 0h-20M66 0h20M47-47l14-14M-47 47l-14 14M47 47l14 14M-47-47l-14-14"/></g>
+      <circle r="48" fill="#ffcf33"/>
+    </g>
+    <use href="#cloud" class="cloud c1" y="50"/>
+    <use href="#cloud" class="cloud c2" y="170"/>
+    <use href="#cloud" class="cloud c3" y="20"/>
+    <path d="M0 470Q220 370 470 450T960 440T1440 420V560H0z" fill="#a5e6b4"/>
+    <path d="M0 520Q300 440 640 505T1440 490V560H0z" fill="#6fd391"/>
+  </svg>
+
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1><span>未滿3公噸的</span><span>載人吊車，</span><span>也要檢查合格</span><span>才能使用</span></h1>
+      <p>吊升荷重未滿三公噸，具有搭乘設備供乘載或吊升人員之移動式起重機，自民國115年12月23日起列為危險性機械。</p>
+      <div class="actions">
+        <a class="btn" href="#check">我的吊車要申請嗎？</a>
+        <a class="btn btn-white" href="#office">找送件窗口</a>
+      </div>
+    </div>
+
+    <svg class="scene" id="scene" viewBox="0 0 660 480" role="img" aria-label="動畫：載人吊車開到店家前，伸出外伸撐座與伸臂，把人員送到招牌旁，招牌亮起「檢查合格」">
+      <!-- 店家 -->
+      <g>
+        <rect x="484" y="84" width="170" height="396" rx="10" fill="#ff8a6b"/>
+        <rect x="474" y="72" width="190" height="20" rx="8" fill="#f4694a"/>
+        <g fill="#fff3c4"><rect x="508" y="212" width="50" height="58" rx="6"/><rect x="580" y="212" width="50" height="58" rx="6"/><rect x="508" y="290" width="50" height="58" rx="6"/><rect x="580" y="290" width="50" height="58" rx="6"/></g>
+        <rect x="506" y="404" width="60" height="76" fill="#7fd4f7"/><rect x="580" y="404" width="54" height="50" fill="#7fd4f7"/>
+        <path d="M478 372h182l10 28H468z" fill="#fff"/>
+        <path d="M478 372h26l-6 28h-30zM530 372h26v28h-28zM582 372h26l4 28h-28zM634 372h26l10 28h-28z" fill="#29b0ef"/>
+        <g id="sign">
+          <rect class="sign-glow" x="484" y="106" width="172" height="80" rx="18" fill="#ffe27a"/>
+          <rect class="sign-face" x="494" y="116" width="152" height="60" rx="12"/>
+          <text class="sign-text" x="570" y="156" text-anchor="middle">檢查合格</text>
+          <g class="spark" stroke="#ffcf33" stroke-width="6" stroke-linecap="round"><path d="M530 58v-20M570 52V30M610 58v-20"/></g>
+        </g>
+      </g>
+
+      <!-- 吊車：初始姿勢為完成舉升，動畫由 app.js 控制 -->
+      <g id="truck">
+        <g id="legs" fill="#ffcf33"><path d="M163 436h16v36h-16zM394 436h16v36h-16z"/><path d="M148 468h46v12h-46zM379 468h46v12h-46z" fill="#f4694a"/></g>
+        <path id="ram" d="M176 392 267 288" stroke="#8fa9c4" stroke-width="13" stroke-linecap="round"/>
+        <g id="boom" transform="translate(170 328) rotate(-30)">
+          <g id="b3"><rect x="150" y="-7" width="135" height="14" rx="5" fill="#ffe58a"/></g>
+          <g id="b2"><rect x="105" y="-11" width="130" height="22" rx="6" fill="#ffd95a"/></g>
+          <rect x="-16" y="-16" width="203" height="32" rx="9" fill="#ffc21a"/>
+          <path d="M20 0h130" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="16 14"/>
+        </g>
+        <path d="M152 434V326a18 18 0 0 1 36 0v108z" fill="#ff9f1c"/>
+        <circle cx="170" cy="328" r="9" fill="#fff"/>
+        <!-- 搭乘設備（原點為伸臂前端） -->
+        <g id="basket" transform="translate(417 186)">
+          <g id="worker">
+            <path d="M22-44h26v50H22z" fill="#ff6b4a"/><path d="M22-26h26M35-44v50" stroke="#ffe27a" stroke-width="5"/>
+            <circle cx="35" cy="-57" r="13" fill="#ffcfa6"/>
+            <path d="M19-59a16 16 0 0 1 32 0z" fill="#fff"/><path d="M15-59h40" stroke="#ffcf33" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="40" cy="-55" r="1.8" fill="#1d3f66"/><path d="M36-49q4 3 7 0" stroke="#1d3f66" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <g id="arm" transform="rotate(0 42 -36)"><path d="M42-36 66-44" stroke="#ff6b4a" stroke-width="10" stroke-linecap="round"/><circle cx="69" cy="-45" r="6" fill="#ffcfa6"/><path d="M69-45 74-62" stroke="#8d5a34" stroke-width="5" stroke-linecap="round"/><path d="M66-65 84-60" stroke="#5f7f9f" stroke-width="10" stroke-linecap="round"/></g>
+          </g>
+          <path d="M2-26h64" stroke="#0f7cc9" stroke-width="6" stroke-linecap="round"/>
+          <path d="M2-26v30M66-26v30M34-26v30" stroke="#0f7cc9" stroke-width="5"/>
+          <rect x="-2" y="0" width="72" height="34" rx="7" fill="#29b0ef"/>
+          <path d="M12 17h44" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 9"/>
+        </g>
+        <!-- 車身 -->
+        <path d="M48 446v-46l18-40q3-7 11-7h65v93z" fill="#29b0ef"/>
+        <path d="M61 396l12-28q2-4 6-4h27v32z" fill="#e8f8ff"/>
+        <path d="M114 364v70" stroke="#0f8fd0" stroke-width="3"/><path d="M120 404h12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        <rect x="44" y="418" width="14" height="13" rx="5" fill="#fff3a6"/>
+        <rect x="200" y="398" width="216" height="40" rx="6" fill="#ff6b4a"/>
+        <path d="M252 398v40M308 398v40M364 398v40" stroke="#ffa28d" stroke-width="5"/>
+        <rect x="44" y="434" width="374" height="15" rx="7" fill="#4b7396"/>
+        <g class="wheel" id="w1"><circle cx="96" cy="451" r="29" fill="#3d5f80"/><circle cx="96" cy="451" r="14" fill="#fff"/><path d="M96 440v22M85 451h22" stroke="#8fa9c4" stroke-width="4"/></g>
+        <g class="wheel" id="w2"><circle cx="328" cy="451" r="29" fill="#3d5f80"/><circle cx="328" cy="451" r="14" fill="#fff"/><path d="M328 440v22M317 451h22" stroke="#8fa9c4" stroke-width="4"/></g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="road" aria-hidden="true"></div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <h2>新制重點</h2>
+    <div class="news">
+      <div class="news-main">
+        <h3>兩種未滿3公噸的起重機，納入危險性機械管理</h3>
+        <p>自115年12月23日起，須檢查合格才能使用。</p>
+        <div class="kinds">
+          <figure>
+            <svg viewBox="0 0 220 170" aria-hidden="true">
+              <path d="M10 160h200" stroke="#6fd391" stroke-width="10" stroke-linecap="round"/>
+              <path d="M66 156V38h22v118M66 60l22 22M66 82l22 22M66 104l22 22M66 126l22 22" stroke="#ff9f1c" stroke-width="6" fill="none"/>
+              <path d="M28 38h176M77 12 28 38M77 12l110 26M77 12v26" stroke="#ff9f1c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+              <rect x="22" y="38" width="26" height="22" rx="4" fill="#4b7396"/>
+              <g class="trolley"><rect x="142" y="36" width="24" height="10" rx="4" fill="#ff6b4a"/><path d="M154 46v44" stroke="#4b7396" stroke-width="3"/><rect x="138" y="90" width="32" height="24" rx="5" fill="#29b0ef"/></g>
+            </svg>
+            <figcaption>塔式起重機</figcaption>
+          </figure>
+          <figure class="focus">
+            <svg viewBox="0 0 220 170" aria-hidden="true">
+              <path d="M10 160h200" stroke="#6fd391" stroke-width="10" stroke-linecap="round"/>
+              <g class="bob"><path d="M110-10v24M110 14 72 84M110 14l38 70" stroke="#4b7396" stroke-width="4" fill="none"/>
+              <path d="M98 74h24v34H98z" fill="#ff6b4a"/><circle cx="110" cy="62" r="12" fill="#ffcfa6"/><path d="M95 61a15 15 0 0 1 30 0z" fill="#fff"/>
+              <path d="M74 84h72" stroke="#0f7cc9" stroke-width="6" stroke-linecap="round"/><rect x="70" y="98" width="80" height="34" rx="8" fill="#29b0ef"/></g>
+            </svg>
+            <figcaption>具有搭乘設備供乘載或吊升人員之移動式起重機<b>本站介紹的機具</b></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="check" class="sun">
+  <div class="wrap">
+    <h2>我的吊車需要申請嗎？</h2>
+    <form class="checker" id="checker">
+      <div class="questions">
+        <fieldset>
+          <legend>吊車有沒有載人用的搭乘設備？</legend>
+          <label><input type="radio" name="basket" value="yes"><span>有，直結式或吊掛式</span></label>
+          <label><input type="radio" name="basket" value="no"><span>沒有，只吊貨物</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>吊升荷重是多少？</legend>
+          <label><input type="radio" name="load" value="under"><span>未滿3公噸</span></label>
+          <label><input type="radio" name="load" value="over"><span>3公噸以上</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>這台機具何時設置？</legend>
+          <label><input type="radio" name="age" value="old"><span>115年12月23日前</span></label>
+          <label><input type="radio" name="age" value="new"><span>115年12月23日以後</span></label>
+        </fieldset>
+      </div>
+      <div class="result" id="result" aria-live="polite">
+        <h3>選好三個答案，這裡會顯示結果</h3>
+        <p>吊升荷重是指依構造及材質所能吊升的最大荷重，請查看機具銘牌或原廠型錄。</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="video" class="skyblue">
+  <div class="wrap video-in">
+    <div>
+      <h2><span>送件前，先看</span><span>安定度試驗怎麼做</span></h2>
+      <p>照著影片確認自己的機具，現場檢查會更順利。</p>
+      <svg class="tilt" viewBox="0 0 300 170" aria-hidden="true">
+        <path d="M10 158h280" stroke="#6fd391" stroke-width="10" stroke-linecap="round"/>
+        <g class="rock"><path d="M40 134v-26l12-22h34v48z" fill="#29b0ef"/><rect x="40" y="126" width="150" height="12" rx="6" fill="#4b7396"/><rect x="110" y="106" width="78" height="22" rx="4" fill="#ff6b4a"/><path d="M98 124V78M98 80l134-46" stroke="#ffc21a" stroke-width="13" stroke-linecap="round"/><circle cx="66" cy="140" r="14" fill="#3d5f80"/><circle cx="158" cy="140" r="14" fill="#3d5f80"/></g>
+        <g class="lift"><path d="M232 36v54" stroke="#4b7396" stroke-width="3"/><path d="M214 90h36l8 34h-52z" fill="#ff9f1c"/></g>
+      </svg>
+    </div>
+    <div class="player" id="player">
+      <iframe data-src="https://www.youtube-nocookie.com/embed/lvUAPTlA3oQ?rel=0" title="影片：安定度試驗介紹" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <h2>既有機具的申請步驟</h2>
+    <ol class="steps">
+      <li>
+        <svg viewBox="0 0 160 110" aria-hidden="true"><rect x="22" y="58" width="104" height="24" rx="6" fill="#ff6b4a"/><path d="M24 58 40 34h30v24z" fill="#29b0ef"/><circle cx="48" cy="84" r="13" fill="#3d5f80"/><circle cx="106" cy="84" r="13" fill="#3d5f80"/><g class="scan"><circle cx="58" cy="52" r="24" fill="#fff" fill-opacity=".55" stroke="#ffb000" stroke-width="7"/><path d="M76 70l18 18" stroke="#ffb000" stroke-width="10" stroke-linecap="round"/></g></svg>
+        <h3>先自行確認機具狀況</h3>
+        <p>照影片確認安定度，再檢查安全裝置、鋼索與搭乘設備。</p>
+        <a href="#video">看試驗影片</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 160 110" aria-hidden="true"><rect x="16" y="10" width="128" height="90" rx="10" fill="#29b0ef"/><path d="M16 40h128M16 70h128M48 10v90M80 10v90M112 10v90" stroke="#5cc6f6" stroke-width="2"/><path class="draw" pathLength="100" d="M32 84h70M44 84V60M44 62l72-36M116 26v26M106 52h20v14h-20z" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>準備圖面與強度計算</h3>
+        <p>線上工具可協助整理伸臂強度、安定度與荷重性能資料，產出PDF。它是輔助工具，不是指定格式，也不保證通過審查。</p>
+        <a href="https://pvalearn-ops.github.io/crane3t-apply-2.0/" target="_blank" rel="noopener">開啟準備工具（另開分頁）</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 160 110" aria-hidden="true"><rect x="38" y="12" width="84" height="94" rx="10" fill="#ffc21a"/><rect x="47" y="24" width="66" height="74" rx="5" fill="#fff"/><rect x="62" y="5" width="36" height="16" rx="7" fill="#4b7396"/><path d="M76 42h28M76 62h28M76 82h28" stroke="#c4d8e8" stroke-width="6" stroke-linecap="round"/><g fill="none" stroke="#2fb866" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="tick t1" pathLength="100" d="M54 42l5 5 8-10"/><path class="tick t2" pathLength="100" d="M54 62l5 5 8-10"/><path class="tick t3" pathLength="100" d="M54 82l5 5 8-10"/></g></svg>
+        <h3>填申請書並備齊文件</h3>
+        <p>每台機具填一張，勾選「移動式起重機」和「既有機械檢查」。受檢地點要寫清楚，並留承辦人手機，以便收簡訊。</p>
+        <a href="#docs">核對應備文件</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 160 110" aria-hidden="true"><path class="trail" d="M6 84q34-6 60-26" stroke="#ff9db0" stroke-width="5" stroke-linecap="round" fill="none"/><g class="fly"><rect x="60" y="28" width="78" height="52" rx="8" fill="#ff6b8a"/><path d="M64 34l35 26 35-26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+        <h3>連同檢查費寄給代行檢查機構</h3>
+        <p>用郵局匯票或即期支票付款，和申請書一起寄到所屬轄區的機構。</p>
+        <a href="#office">查送件地址</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 160 110" aria-hidden="true"><path d="M16 14h128" stroke="#ffc21a" stroke-width="12" stroke-linecap="round"/><path d="M20 102h120" stroke="#6fd391" stroke-width="8" stroke-linecap="round"/><g class="hoist"><path d="M80-30v72" stroke="#4b7396" stroke-width="4"/><path d="M58 42h44l10 40H48z" fill="#ff9f1c"/><text x="80" y="70" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">荷重</text></g></svg>
+        <h3>依通知日期接受現場檢查</h3>
+        <p>檢查包括構造與性能。如需荷重試驗或安定性試驗，荷物和吊掛器具由雇主準備，請先向承辦窗口確認重量。</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 160 110" aria-hidden="true"><rect x="22" y="12" width="116" height="84" rx="8" fill="#fff" stroke="#2fb866" stroke-width="6"/><text x="80" y="42" text-anchor="middle" font-size="19" font-weight="700" fill="#1d3f66">合格證</text><path d="M40 58h44M40 74h32" stroke="#bfe8cd" stroke-width="6" stroke-linecap="round"/><g class="stamp"><circle cx="110" cy="70" r="20" fill="#ff6b4a"/><path d="M101 70l7 7 12-14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+        <h3>取得合格證，放在明顯的地方</h3>
+        <p>合格證或影本要掛在駕駛室或作業場所明顯處，並在到期前一個月申請定期檢查。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="docs" class="mint">
+  <div class="wrap">
+    <div class="docs-head">
+      <div>
+        <h2>應備文件</h2>
+        <p>以下9項取自「既有移動式起重機申請檢查檢附資料一覽表」，已略去只適用固定式起重機與吊籠的項目。勾選紀錄只存在你的瀏覽器裡。</p>
+      </div>
+      <div class="docs-tools">
+        <p class="count"><strong id="done">0</strong> / 9 項已備妥</p>
+        <button type="button" class="btn btn-white" id="print">列印清單</button>
+        <button type="button" class="text-btn" id="reset">清除勾選</button>
+      </div>
+    </div>
+    <div class="track" aria-hidden="true">
+      <div class="bar" id="bar"></div>
+      <svg id="mini" viewBox="0 0 70 40"><path d="M66 32v-12l-7-11H46v23z" fill="#29b0ef"/><rect x="4" y="18" width="42" height="13" rx="3" fill="#ff6b4a"/><path d="M42 14 10 5" stroke="#ffc21a" stroke-width="6" stroke-linecap="round"/><circle cx="16" cy="33" r="6" fill="#3d5f80"/><circle cx="55" cy="33" r="6" fill="#3d5f80"/></svg>
+    </div>
+    <ul class="docs" id="doclist">
+      <li><label><input type="checkbox"><span><b>檢查申請書</b>三個代行檢查機構各有版本，可在<a href="#office">送件窗口</a>預覽和下載。</span></label></li>
+      <li><label><input type="checkbox"><span><b>明細表</b>向代行檢查機構索取，並詳實填寫。</span></label></li>
+      <li><label><input type="checkbox"><span><b>組配圖或相當圖件</b>要有形狀、尺寸、結構材料種類與接合方法。可自行繪製整體組配圖，但須註明尺寸。</span></label></li>
+      <li><label><input type="checkbox"><span><b>強度計算書或相當證明文件</b>以數學計算式具體記載。原始計算書不全時，可由事業單位就桁架、伸臂等主要結構自行計算。</span></label></li>
+      <li><label><input type="checkbox"><span><b>結構材料材質證明書或相當證明文件</b>有原製造廠簽署的證明文件，可用書面審查認定。材質不明時，依最低強度採計。</span></label></li>
+      <li><label><input type="checkbox"><span><b>設置時間相關證明文件</b>證明機具在納入適用前就已設置，且未經檢查合格。</span></label></li>
+      <li><label><input type="checkbox"><span><b>自行檢查紀錄</b>表單可向代行檢查機構索取，或在代檢機構共同網站（www.aia.org.tw）下載。</span></label></li>
+      <li class="key"><label><input type="checkbox"><span><b>搭乘設備簽認報告及編號刻印之拓印</b>未滿3公噸移動式起重機附加載人吊掛搭乘設備時適用，是載人吊車特有的文件。</span></label></li>
+      <li><label><input type="checkbox"><span><b>檢查規費</b>支票或匯票抬頭寫「勞動部職業安全衛生署」。</span></label></li>
+    </ul>
+    <button type="button" class="text-btn" data-open="list">看原始一覽表</button>
+  </div>
+</section>
+
+<section id="fee">
+  <div class="wrap fee-in">
+    <div class="price-card">
+      <h2>檢查費</h2>
+      <p class="price"><strong>2,880</strong> 元／台</p>
+      <p>既有移動式起重機檢查，吊升荷重未滿5公噸的費率。</p>
+      <p class="payee">匯票、支票抬頭<b>勞動部職業安全衛生署</b></p>
+      <svg class="coins" viewBox="0 0 120 110" aria-hidden="true"><g stroke="#f09a00" stroke-width="4" fill="#ffe27a"><ellipse cx="60" cy="96" rx="34" ry="10"/><ellipse cx="60" cy="82" rx="34" ry="10"/><ellipse cx="60" cy="68" rx="34" ry="10"/><g class="coin"><circle cx="60" cy="30" r="20"/></g></g></svg>
+    </div>
+    <div class="table-box">
+      <table>
+        <caption>其他可能的費用（未滿5公噸移動式起重機）</caption>
+        <thead><tr><th scope="col">情況</th><th scope="col">計費方式</th><th scope="col" class="num">金額</th></tr></thead>
+        <tbody>
+          <tr><td>指定休息日檢查</td><td>檢查費加收50%</td><td class="num">4,320元</td></tr>
+          <tr><td>不合格後申請複查</td><td>檢查費的60%</td><td class="num">1,728元</td></tr>
+          <tr><td>日後定期檢查</td><td>每台</td><td class="num">2,200元</td></tr>
+          <tr><td>日後變更檢查</td><td>每台</td><td class="num">2,400元</td></tr>
+          <tr><td>補發或換發合格證</td><td>每張</td><td class="num">800元</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="office" class="skyblue">
+  <div class="wrap">
+    <h2>送件窗口</h2>
+    <div class="picker">
+      <label for="county">機具受檢的縣市</label>
+      <select id="county"><option value="">選擇縣市</option></select>
+      <p id="picked" aria-live="polite"></p>
+    </div>
+    <div class="offices">
+      <article data-office="boiler">
+        <h3>中華鍋爐協會</h3>
+        <div class="in">
+          <p class="area">臺北、新北、基隆、桃園、新竹、宜蘭、花蓮、連江（馬祖）</p>
+          <a class="tel" href="tel:+88633163395">03-3163395</a>
+          <address>33051 桃園市桃園區春日路1492號6樓<br>代行檢查組　傳真 03-3162811</address>
+          <button type="button" class="btn" data-open="form-boiler">看申請書</button>
+        </div>
+      </article>
+      <article data-office="cimea">
+        <h3>中華產業機械設備協會</h3>
+        <div class="in">
+          <p class="area">苗栗、臺中、彰化、南投、雲林</p>
+          <a class="tel" href="tel:+886423726599">04-23726599</a>
+          <address>403 台中市西區五權西路一段237號13樓之2<br>代行檢查組　傳真 04-23726577</address>
+          <button type="button" class="btn" data-open="form-cimea">看申請書</button>
+        </div>
+      </article>
+      <article data-office="isha">
+        <h3>中華民國工業安全衛生協會</h3>
+        <div class="in">
+          <p class="area">嘉義、臺南、高雄、屏東、臺東、澎湖、金門</p>
+          <a class="tel" href="tel:+88673333801">07-3333801</a>
+          <address>806 高雄市前鎮區中山二路91號4樓之1<br>代行檢查組　傳真 07-3345718</address>
+          <button type="button" class="btn" data-open="form-isha">看申請書</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq-in">
+    <h2>常見問題</h2>
+    <div>
+      <details open>
+        <summary>施行後沒有檢查合格，還能用嗎？</summary>
+        <p>不能。違反職業安全衛生法第16條第1項，依同法第43條處新臺幣5萬元以上300萬元以下罰鍰。若因此發生死亡等重大職業災害，另有刑事責任。</p>
+      </details>
+      <details>
+        <summary>合格證可以用多久？</summary>
+        <p>依「既有危險性機械及設備安全檢查規則」第18條，既有機械檢查合格證明的有效期限為1年，檢查機構可視結果縮短。實際期限以合格證記載為準。</p>
+      </details>
+      <details>
+        <summary>找不到原廠的強度計算書怎麼辦？</summary>
+        <p>可由事業單位就桁架、伸臂等主要結構自行計算，並依原設計標準或製造當時的相關標準計算。材質不明時，依最低強度採計。</p>
+      </details>
+      <details>
+        <summary>把搭乘設備拆掉，是不是就不用申請？</summary>
+        <p>這次納管的對象是具有搭乘設備供載人的機具。未滿3公噸且只吊貨物的移動式起重機不在範圍內，但也不能再用來載人。如何認定請洽所屬代行檢查機構。</p>
+      </details>
+      <details>
+        <summary>檢查合格後，可以更換零件嗎？</summary>
+        <p>更換伸臂、架台或其他構造部分，要申請變更檢查。更換原動機、吊升結構、鋼索或吊鏈、吊具、制動裝置，要檢附圖件報請備查；材質、規格及尺寸都不變時不用。</p>
+      </details>
+      <details>
+        <summary>這些規定寫在哪些法規裡？</summary>
+        <ul>
+          <li><b>危險性機械及設備安全檢查規則</b>：第3條列出適用機械，第22至31條是移動式起重機的各項檢查，第168條訂定施行日。114年12月23日修正發布的第3條，自發布後一年施行。</li>
+          <li><b>既有危險性機械及設備安全檢查規則</b>：第2條定義既有機械，第4條規定申請文件，第18條規定合格證效期。</li>
+          <li><b>職業安全衛生法</b>：第16條規定危險性機械須檢查合格才能使用，第43條是罰則。</li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>本頁整理申請資訊供參考，並非主管機關公告。法規、費用與受理方式以勞動部職業安全衛生署及各代行檢查機構的最新公告為準。內容更新：115年12月21日。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
