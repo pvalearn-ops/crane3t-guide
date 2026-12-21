@@ -77,13 +77,11 @@
   /* ---------- 頁內視窗：申請書、一覽表 ---------- */
   const form = (id, name, ext) => ({
     title: `${name}申請書`,
-    images: [[`images/form-${id}-1.webp`, '危險性機械檢查申請書正面'], [`images/form-${id}-2.webp`, '申請書背面：代行檢查收費基準表']],
-    files: [['下載Word', `downloads/form-${id}.${ext}`, `危險性機械檢查申請書-${name}.${ext}`], ['下載PDF', `downloads/form-${id}.pdf`, `危險性機械檢查申請書-${name}.pdf`]]
+    images: [[`images/form-${id}-1.webp`, '危險性機械檢查申請書正面'], [`images/form-${id}-2.webp`, '申請書背面：代行檢查收費基準表']]
   });
   const sheet = (id, title, pages) => ({
     title,
-    images: Array.from({ length: pages }, (_, i) => [`images/${id}-${i + 1}.webp`, `${title}第${i + 1}頁`]),
-    files: [['下載Word', `downloads/${id}.doc`, `${title}.doc`], ['下載PDF', `downloads/${id}.pdf`, `${title}.pdf`]]
+    images: Array.from({ length: pages }, (_, i) => [`images/${id}-${i + 1}.webp`, `${title}第${i + 1}頁`])
   });
   const VIEWS = {
     'spec-sheet': sheet('spec-sheet', '移動式起重機明細表', 1),
@@ -100,9 +98,8 @@
     const v = VIEWS[key];
     const d = document.createElement('dialog');
     d.setAttribute('aria-label', v.title);
-    const files = (v.files || []).map(([t, href, name]) => `<a class="btn btn-white" href="${href}" download="${name}">${t}</a>`).join('');
     const body = v.images.map(([src, alt]) => `<img src="${src}" alt="${alt}">`).join('');
-    d.innerHTML = `<div class="dlg-head"><h2>${v.title}</h2>${files}<button type="button" class="btn">關閉</button></div><div class="dlg-body">${body}</div>`;
+    d.innerHTML = `<div class="dlg-head"><h2>${v.title}</h2><button type="button" class="btn">關閉</button></div><div class="dlg-body">${body}</div>`;
     d.querySelector('button').addEventListener('click', () => d.close());
     d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
     document.body.append(d);
@@ -114,6 +111,21 @@
     const key = b.dataset.open;
     (dialogs[key] = dialogs[key] || build(key)).showModal();
   });
+
+  /* ---------- 申請流程圖：一次展開一個步驟 ---------- */
+  const nodes = $$('#flow .node');
+  const openStep = (n) => nodes.forEach((b, i) => {
+    const on = i === n;
+    b.setAttribute('aria-expanded', on);
+    document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+  });
+  nodes.forEach((b, i) => b.addEventListener('click', () => openStep(b.getAttribute('aria-expanded') === 'true' ? -1 : i)));
+  $$('#flow [data-step]').forEach((b) => b.addEventListener('click', () => {
+    const n = b.dataset.step - 1;
+    openStep(n);
+    nodes[n].focus({ preventScroll: true });
+    nodes[n].scrollIntoView({ block: 'nearest' });
+  }));
 
   /* ---------- 適用判斷 ---------- */
   const RESULTS = {
