@@ -40,7 +40,13 @@ section{padding-block:76px}
 
 /* 首屏 */
 .hero{position:relative;padding:0;overflow:hidden;background:linear-gradient(#8bdcff,#d8f4ff 75%)}
-.sky{position:absolute;inset:0 0 26px;width:100%;height:calc(100% - 26px)}
+.sky{position:absolute;inset:0 0 26px}
+.sky svg{position:absolute;display:block}
+.sun-pic{left:52%;top:28px;width:168px;overflow:visible}
+.clouds{position:absolute;inset:0 0 0 44%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}
+.cloud{left:0;width:150px}
+.c1{top:120px}.c2{top:44px;width:120px}.c3{top:210px;width:96px}
+.hills{left:0;bottom:0;width:100%;height:36%}
 .hero-in{position:relative;display:grid;grid-template-columns:1fr 1.25fr;gap:16px;align-items:end;padding-top:36px}
 .hero-text{position:relative;z-index:1;align-self:center;padding-bottom:48px}
 h1{font-size:clamp(36px,4.6vw,58px);line-height:1.24}
@@ -54,15 +60,21 @@ h1 span,h2 span{display:inline-block}
 .sign-face{fill:#fff;stroke:var(--green);stroke-width:5}
 .sign-text{font:700 32px var(--round);fill:#1f9a50}
 .spark{transition:opacity .3s}
+.spark path{transform-box:fill-box;transform-origin:center;animation:twinkle 1.3s ease-in-out infinite alternate}
+.spark g:nth-child(2) path{animation-delay:-.5s}
+.spark g:nth-child(3) path{animation-delay:-.9s}
+#sign:not(.off) .sign-glow{animation:glow 1.3s ease-in-out infinite alternate}
+@keyframes twinkle{from{transform:scale(.25) rotate(0)}to{transform:scale(1.15) rotate(45deg)}}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
 #sign.off .sign-glow,#sign.off .spark{opacity:0}
 #sign.off .sign-face{fill:#d3dfe8;stroke:#a9bfd0}
 #sign.off .sign-text{fill:#8aa3b8}
 
 /* 持續動畫 */
 .rays{animation:spin 24s linear infinite}
-.cloud{animation:drift 60s linear infinite}
-.c2{animation-duration:85s;animation-delay:-40s}
-.c3{animation-duration:72s;animation-delay:-52s}
+.cloud{animation:drift 46s linear infinite;animation-delay:-14s}
+.c2{animation-duration:58s;animation-delay:-40s}
+.c3{animation-duration:52s;animation-delay:-4s}
 .trolley{animation:slide 5s ease-in-out infinite alternate}
 .bob{animation:bob 2.6s ease-in-out infinite alternate}
 .rock{transform-origin:158px 154px;animation:rock 3s ease-in-out infinite alternate}
@@ -80,7 +92,7 @@ h1 span,h2 span{display:inline-block}
 .coin{transform-box:fill-box;transform-origin:center;animation:coin 2.4s ease-in-out infinite}
 .still *{animation-play-state:paused!important}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes drift{from{transform:translateX(-180px)}to{transform:translateX(1480px)}}
+@keyframes drift{from{left:-160px}to{left:100%}}
 @keyframes slide{from{transform:translateX(-44px)}to{transform:translateX(26px)}}
 @keyframes bob{from{transform:translateY(-6px)}to{transform:translateY(16px)}}
 @keyframes rock{from{transform:rotate(0)}to{transform:rotate(2.5deg)}}
@@ -287,6 +299,10 @@ body:has(dialog[open]){overflow:hidden}
   .hero-in,.checker,.fee-in,.faq-in,.video-in{grid-template-columns:1fr}
   .hero-in{padding-top:26px}
   .hero-text{padding-bottom:4px}
+  .sun-pic{left:auto;right:12px;top:22px;width:112px}
+  .clouds{inset:auto 0 190px;height:120px;-webkit-mask-image:none;mask-image:none}
+  .c1{top:50px;width:92px}.c2{top:0;width:72px}.c3{top:84px;width:60px}
+  .hills{height:24%}
   .checker,.video-in{gap:26px}.fee-in{gap:32px}.faq-in{gap:0}
   .news-main,.result,.price-card{padding:22px}
   .news-main{border-radius:24px}
