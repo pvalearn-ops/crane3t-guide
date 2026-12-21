@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261221b">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -23,6 +23,7 @@
       <a href="#video">試驗影片</a>
       <a href="#steps">申請步驟</a>
       <a href="#docs">應備文件</a>
+      <a href="#download">檔案下載</a>
       <a href="#fee">費用</a>
       <a href="#office">送件窗口</a>
       <a href="#faq">常見問題</a>
@@ -218,7 +219,7 @@
         <svg viewBox="0 0 160 110" aria-hidden="true"><rect x="38" y="12" width="84" height="94" rx="10" fill="#ffc21a"/><rect x="47" y="24" width="66" height="74" rx="5" fill="#fff"/><rect x="62" y="5" width="36" height="16" rx="7" fill="#4b7396"/><path d="M76 42h28M76 62h28M76 82h28" stroke="#c4d8e8" stroke-width="6" stroke-linecap="round"/><g fill="none" stroke="#2fb866" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="tick t1" pathLength="100" d="M54 42l5 5 8-10"/><path class="tick t2" pathLength="100" d="M54 62l5 5 8-10"/><path class="tick t3" pathLength="100" d="M54 82l5 5 8-10"/></g></svg>
         <h3>填申請書並備齊文件</h3>
         <p>每台機具填一張，勾選「移動式起重機」和「既有機械檢查」。受檢地點要寫清楚，並留承辦人手機，以便收簡訊。</p>
-        <a href="#docs">核對應備文件</a>
+        <a href="#download">下載表單</a>
       </li>
       <li>
         <svg viewBox="0 0 160 110" aria-hidden="true"><path class="trail" d="M6 84q34-6 60-26" stroke="#ff9db0" stroke-width="5" stroke-linecap="round" fill="none"/><g class="fly"><rect x="60" y="28" width="78" height="52" rx="8" fill="#ff6b8a"/><path d="M64 34l35 26 35-26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
@@ -258,20 +259,45 @@
       <svg id="mini" viewBox="0 0 70 40"><path d="M66 32v-12l-7-11H46v23z" fill="#29b0ef"/><rect x="4" y="18" width="42" height="13" rx="3" fill="#ff6b4a"/><path d="M42 14 10 5" stroke="#ffc21a" stroke-width="6" stroke-linecap="round"/><circle cx="16" cy="33" r="6" fill="#3d5f80"/><circle cx="55" cy="33" r="6" fill="#3d5f80"/></svg>
     </div>
     <ul class="docs" id="doclist">
-      <li><label><input type="checkbox"><span><b>檢查申請書</b>三個代行檢查機構各有版本，可在<a href="#office">送件窗口</a>預覽和下載。</span></label></li>
-      <li><label><input type="checkbox"><span><b>明細表</b>向代行檢查機構索取，並詳實填寫。</span></label></li>
+      <li><label><input type="checkbox"><span><b>檢查申請書</b>三個代行檢查機構各有版本，依受檢地點<a href="#download">下載</a>一份。</span></label></li>
+      <li><label><input type="checkbox"><span><b>明細表</b><a href="#download">下載</a>後填寫二份，一份送檢查機構，一份自行留存。</span></label></li>
       <li><label><input type="checkbox"><span><b>組配圖或相當圖件</b>要有形狀、尺寸、結構材料種類與接合方法。可自行繪製整體組配圖，但須註明尺寸。</span></label></li>
       <li><label><input type="checkbox"><span><b>強度計算書或相當證明文件</b>以數學計算式具體記載。原始計算書不全時，可由事業單位就桁架、伸臂等主要結構自行計算。</span></label></li>
       <li><label><input type="checkbox"><span><b>結構材料材質證明書或相當證明文件</b>有原製造廠簽署的證明文件，可用書面審查認定。材質不明時，依最低強度採計。</span></label></li>
-      <li><label><input type="checkbox"><span><b>設置時間相關證明文件</b>證明機具在納入適用前就已設置，且未經檢查合格。</span></label></li>
-      <li><label><input type="checkbox"><span><b>自行檢查紀錄</b>表單可向代行檢查機構索取，或在代檢機構共同網站（www.aia.org.tw）下載。</span></label></li>
+      <li><label><input type="checkbox"><span><b>設置時間相關證明文件</b><a href="#download">下載</a>設置時間切結書，並附進口報單、車主聯（須載明框式附加吊桿）或其他證明。</span></label></li>
+      <li><label><input type="checkbox"><span><b>自行檢查紀錄</b><a href="#download">下載</a>後逐項檢查並詳實填寫，確認符合規定。</span></label></li>
       <li class="key"><label><input type="checkbox"><span><b>搭乘設備簽認報告及編號刻印之拓印</b>未滿3公噸移動式起重機附加載人吊掛搭乘設備時適用，是載人吊車特有的文件。</span></label></li>
       <li><label><input type="checkbox"><span><b>檢查規費</b>支票或匯票抬頭寫「勞動部職業安全衛生署」。</span></label></li>
     </ul>
-    <button type="button" class="text-btn" data-open="list">看原始一覽表</button>
+    <a class="btn" href="#download">下載表單</a>
   </div>
 </section>
 
+<section id="download" class="pinkbg">
+  <div class="wrap">
+    <div class="dl-head">
+      <div>
+        <h2>檔案下載</h2>
+        <p>申請會用到的表單都在這裡。Word檔可直接打字，PDF適合列印後手寫。</p>
+      </div>
+      <a class="btn big" href="downloads/all-forms.zip" download="未滿3公噸載人吊車申請表單.zip"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="drop" d="M20 4v18M12 15l8 8 8-8" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 27v8h30v-8" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>一次下載全部（ZIP）</a>
+    </div>
+    <h3>檢查申請書，依受檢地點選一份</h3>
+    <ul class="files-list">
+      <li><div><b>檢查申請書：中華鍋爐協會</b>受檢地點在臺北、新北、基隆、桃園、新竹、宜蘭、花蓮、連江</div><div class="get"><button type="button" class="text-btn" data-open="form-boiler" aria-label="預覽檢查申請書：中華鍋爐協會">預覽</button><a class="btn" href="downloads/form-boiler.doc" download="檢查申請書-中華鍋爐協會.doc" aria-label="下載檢查申請書：中華鍋爐協會 Word檔">Word</a><a class="btn btn-line" href="downloads/form-boiler.pdf" download="檢查申請書-中華鍋爐協會.pdf" aria-label="下載檢查申請書：中華鍋爐協會 PDF檔">PDF</a></div></li>
+      <li><div><b>檢查申請書：中華產業機械設備協會</b>受檢地點在苗栗、臺中、彰化、南投、雲林</div><div class="get"><button type="button" class="text-btn" data-open="form-cimea" aria-label="預覽檢查申請書：中華產業機械設備協會">預覽</button><a class="btn" href="downloads/form-cimea.doc" download="檢查申請書-中華產業機械設備協會.doc" aria-label="下載檢查申請書：中華產業機械設備協會 Word檔">Word</a><a class="btn btn-line" href="downloads/form-cimea.pdf" download="檢查申請書-中華產業機械設備協會.pdf" aria-label="下載檢查申請書：中華產業機械設備協會 PDF檔">PDF</a></div></li>
+      <li><div><b>檢查申請書：中華民國工業安全衛生協會</b>受檢地點在嘉義、臺南、高雄、屏東、臺東、澎湖、金門</div><div class="get"><button type="button" class="text-btn" data-open="form-isha" aria-label="預覽檢查申請書：中華民國工業安全衛生協會">預覽</button><a class="btn" href="downloads/form-isha.docx" download="檢查申請書-中華民國工業安全衛生協會.docx" aria-label="下載檢查申請書：中華民國工業安全衛生協會 Word檔">Word</a><a class="btn btn-line" href="downloads/form-isha.pdf" download="檢查申請書-中華民國工業安全衛生協會.pdf" aria-label="下載檢查申請書：中華民國工業安全衛生協會 PDF檔">PDF</a></div></li>
+    </ul>
+    <h3>其他表單</h3>
+    <ul class="files-list">
+      <li><div><b>移動式起重機明細表</b>填寫二份，一份送檢查機構，一份自行留存</div><div class="get"><button type="button" class="text-btn" data-open="spec-sheet" aria-label="預覽移動式起重機明細表">預覽</button><a class="btn" href="downloads/spec-sheet.doc" download="移動式起重機明細表.doc" aria-label="下載移動式起重機明細表 Word檔">Word</a><a class="btn btn-line" href="downloads/spec-sheet.pdf" download="移動式起重機明細表.pdf" aria-label="下載移動式起重機明細表 PDF檔">PDF</a></div></li>
+      <li><div><b>移動式起重機自行檢查紀錄</b>逐項檢查機具並記錄實測數據，共3頁</div><div class="get"><button type="button" class="text-btn" data-open="self-check" aria-label="預覽移動式起重機自行檢查紀錄">預覽</button><a class="btn" href="downloads/self-check.doc" download="移動式起重機自行檢查紀錄.doc" aria-label="下載移動式起重機自行檢查紀錄 Word檔">Word</a><a class="btn btn-line" href="downloads/self-check.pdf" download="移動式起重機自行檢查紀錄.pdf" aria-label="下載移動式起重機自行檢查紀錄 PDF檔">PDF</a></div></li>
+      <li><div><b>設置時間切結書</b>切結機具在115年12月23日前設置，並附進口報單、車主聯等證明。請用Word檔，把{ }標示處換成機具資料</div><div class="get"><button type="button" class="text-btn" data-open="affidavit-date" aria-label="預覽設置時間切結書">預覽</button><a class="btn" href="downloads/affidavit-date.doc" download="設置時間切結書.doc" aria-label="下載設置時間切結書 Word檔">Word</a><a class="btn btn-line" href="downloads/affidavit-date.pdf" download="設置時間切結書.pdf" aria-label="下載設置時間切結書 PDF檔">PDF</a></div></li>
+      <li><div><b>監理資料切結書</b>切結機具現況與行車執照、汽車新領牌照登記書所載一致。請用Word檔，把{ }標示處換成機具資料</div><div class="get"><button type="button" class="text-btn" data-open="affidavit-vehicle" aria-label="預覽監理資料切結書">預覽</button><a class="btn" href="downloads/affidavit-vehicle.doc" download="監理資料切結書.doc" aria-label="下載監理資料切結書 Word檔">Word</a><a class="btn btn-line" href="downloads/affidavit-vehicle.pdf" download="監理資料切結書.pdf" aria-label="下載監理資料切結書 PDF檔">PDF</a></div></li>
+      <li><div><b>檢附資料一覽表</b>代行檢查機構的原始清單，供核對用</div><div class="get"><button type="button" class="text-btn" data-open="list" aria-label="預覽檢附資料一覽表">預覽</button><a class="btn" href="downloads/documents-list.doc" download="檢附資料一覽表.doc" aria-label="下載檢附資料一覽表 Word檔">Word</a><a class="btn btn-line" href="downloads/documents-list.pdf" download="檢附資料一覽表.pdf" aria-label="下載檢附資料一覽表 PDF檔">PDF</a></div></li>
+    </ul>
+  </div>
+</section>
 <section id="fee">
   <div class="wrap fee-in">
     <div class="price-card">
@@ -389,6 +415,6 @@
   </div>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=20261221b"></script>
 </body>
 </html>

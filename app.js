@@ -80,12 +80,17 @@
     images: [[`images/form-${id}-1.webp`, '危險性機械檢查申請書正面'], [`images/form-${id}-2.webp`, '申請書背面：代行檢查收費基準表']],
     files: [['下載Word', `downloads/form-${id}.${ext}`, `危險性機械檢查申請書-${name}.${ext}`], ['下載PDF', `downloads/form-${id}.pdf`, `危險性機械檢查申請書-${name}.pdf`]]
   });
+  const sheet = (id, title, pages) => ({
+    title,
+    images: Array.from({ length: pages }, (_, i) => [`images/${id}-${i + 1}.webp`, `${title}第${i + 1}頁`]),
+    files: [['下載Word', `downloads/${id}.doc`, `${title}.doc`], ['下載PDF', `downloads/${id}.pdf`, `${title}.pdf`]]
+  });
   const VIEWS = {
-    list: {
-      title: '檢附資料一覽表',
-      images: [['images/documents-list-1.webp', '既有移動式起重機申請檢查檢附資料一覽表']],
-      files: [['下載Word', 'downloads/documents-list.doc', '檢附資料一覽表.doc'], ['下載PDF', 'downloads/documents-list.pdf', '檢附資料一覽表.pdf']]
-    },
+    'spec-sheet': sheet('spec-sheet', '移動式起重機明細表', 1),
+    'self-check': sheet('self-check', '移動式起重機自行檢查紀錄', 3),
+    'affidavit-date': sheet('affidavit-date', '設置時間切結書', 1),
+    'affidavit-vehicle': sheet('affidavit-vehicle', '監理資料切結書', 1),
+    list: sheet('documents-list', '檢附資料一覽表', 1),
     'form-boiler': form('boiler', '中華鍋爐協會', 'doc'),
     'form-cimea': form('cimea', '中華產業機械設備協會', 'doc'),
     'form-isha': form('isha', '中華民國工業安全衛生協會', 'docx')

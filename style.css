@@ -163,6 +163,22 @@ fieldset input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3
 .docs b{display:block}
 .docs .key label{background:var(--sun)}
 
+/* 檔案下載 */
+.pinkbg{background:var(--p-pink)}
+.dl-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:32px}
+.dl-head h2{margin-bottom:8px}
+.big{display:inline-flex;align-items:center;gap:12px;font-size:20px;padding:16px 28px;flex-shrink:0}
+.big svg{width:30px;height:30px}
+.drop{animation:drop 1.6s ease-in-out infinite alternate}
+@keyframes drop{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+.files-list{list-style:none;margin:14px 0 34px;padding:0;display:grid;gap:10px}
+.files-list:last-child{margin-bottom:0}
+.files-list li{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;background:#fff;border-radius:20px;padding:14px 22px}
+.files-list b{display:block;font-size:19px}
+.get{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.get .btn{font-size:16px;padding:9px 20px}
+.btn-line{background:var(--p-sky);color:var(--blue)}
+
 /* 費用 */
 .fee-in{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center}
 .price-card{position:relative;background:var(--p-sun);border-radius:28px;padding:32px}
@@ -227,7 +243,7 @@ dialog::backdrop{background:rgb(41 140 200/.55)}
 .dlg-body img{display:block;width:100%;max-width:980px;height:auto;margin:16px auto}
 body:has(dialog[open]){overflow:hidden}
 
-@media (max-width:1080px){
+@media (max-width:1160px){
   .top-in{flex-direction:column;align-items:stretch;gap:0;padding-block:10px 6px}
   html{scroll-padding-top:86px}
   .top nav{margin-inline:-11px}
@@ -250,6 +266,7 @@ body:has(dialog[open]){overflow:hidden}
   .result{min-height:0}
   .tilt{display:none}
   .docs-tools{flex-wrap:wrap;gap:8px 16px}
+  .dl-head,.files-list li{flex-direction:column;align-items:start}
   .docs label{padding:14px 16px;gap:14px}
   .offices .on{transform:none}
   .helper{grid-template-columns:76px 1fr;gap:16px;padding:22px}
@@ -260,7 +277,7 @@ body:has(dialog[open]){overflow:hidden}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
   body{font-size:12pt}
-  main>section:not(#docs),.top,footer,.track,.docs-tools button,.docs-head p:not(.count),.skip,#docs>.wrap>.text-btn{display:none}
+  main>section:not(#docs),.top,footer,.track,.docs-tools button,.docs-head p:not(.count),.skip,#docs>.wrap>.btn{display:none}
   section{padding:0}
   .docs label{padding:4px 0}
   .docs li{break-inside:avoid}
