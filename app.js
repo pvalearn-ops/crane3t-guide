@@ -119,7 +119,22 @@
     b.setAttribute('aria-expanded', on);
     document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
   });
-  nodes.forEach((b, i) => b.addEventListener('click', () => openStep(b.getAttribute('aria-expanded') === 'true' ? -1 : i)));
+  // 橫式流程圖且有滑鼠時，移到步驟上就展開；直式（手機）維持點選開合，避免版面跳動
+  const hoverable = matchMedia('(hover: hover) and (min-width: 961px)');
+  let hoverTimer;
+  nodes.forEach((b, i) => {
+    b.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse' || !hoverable.matches) return;
+      hoverTimer = setTimeout(() => openStep(i), 150); // 略等一下，避免滑過時誤切換
+    });
+    b.addEventListener('pointerleave', () => clearTimeout(hoverTimer));
+    b.addEventListener('focus', () => { if (hoverable.matches && b.matches(':focus-visible')) openStep(i); });
+    b.addEventListener('click', () => {
+      const close = !hoverable.matches && b.getAttribute('aria-expanded') === 'true';
+      openStep(close ? -1 : i);
+    });
+  });
+  openStep(0);
   $$('#flow [data-step]').forEach((b) => b.addEventListener('click', () => {
     const n = b.dataset.step - 1;
     openStep(n);
