@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
-<link rel="stylesheet" href="style.css?v=20261221g">
+<link rel="stylesheet" href="style.css?v=20261222a">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -237,17 +237,18 @@
           <h3>步驟3：填申請書並備齊文件</h3>
           <ul><li>每台機具填一張申請書</li><li>勾選「移動式起重機」和「既有機械檢查」</li><li>受檢地點要寫清楚，並留承辦人手機，以便收簡訊</li></ul>
           <div class="acts"><a class="btn" href="#download">下載表單</a><a class="btn btn-line" href="#docs">核對應備文件</a></div>
-          <button type="button" class="text-btn" data-step="4">下一步：寄件並繳費</button>
+          <button type="button" class="text-btn" data-step="4">下一步：寄件送審</button>
         </div>
       </li>
       <li>
         <button type="button" class="node" aria-expanded="false" aria-controls="step4">
           <span class="pic"><svg viewBox="0 0 160 110" aria-hidden="true"><path class="trail" d="M6 84q34-6 60-26" stroke="#ff9db0" stroke-width="5" stroke-linecap="round" fill="none"/><g class="fly"><rect x="60" y="28" width="78" height="52" rx="8" fill="#ff6b8a"/><path d="M64 34l35 26 35-26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
-          <span class="label"><b>4. 寄件並繳費</b></span>
+          <span class="label"><b>4. 寄件送審</b><span class="branch pay">審查通過才繳費</span></span>
         </button>
         <div class="detail" id="step4" hidden>
-          <h3>步驟4：連同檢查費寄給代行檢查機構</h3>
-          <ul><li>用郵局匯票或即期支票付款，每台2,880元</li><li>抬頭寫「勞動部職業安全衛生署」</li><li>和申請書一起寄到所屬轄區的機構</li></ul>
+          <h3>步驟4：寄件送審，審查通過後再繳費</h3>
+          <p class="notice"><b>寄件時先不要附檢查費！</b>書面審查通過後，代行檢查機構會通知繳費，收到通知再繳。</p>
+          <ul><li>把申請書和應備文件寄到所屬轄區的代行檢查機構</li><li>收到繳費通知後，用郵局匯票或即期支票付款，每台2,880元</li><li>抬頭寫「勞動部職業安全衛生署」</li></ul>
           <div class="acts"><a class="btn" href="#office">查送件地址</a><a class="btn btn-line" href="#fee">看檢查費</a></div>
           <button type="button" class="text-btn" data-step="5">下一步：接受現場檢查</button>
         </div>
@@ -305,7 +306,7 @@
       <li><label><input type="checkbox"><span><b>設置時間相關證明文件</b><a href="#download">下載</a>並填寫設置時間切結書和監理資料切結書，另附進口報單、車主聯（須載明框式附加吊桿）或其他證明。</span></label></li>
       <li><label><input type="checkbox"><span><b>自行檢查紀錄</b><a href="#download">下載</a>後逐項檢查並詳實填寫，確認符合規定。</span></label></li>
       <li class="key"><label><input type="checkbox"><span><b>搭乘設備簽認報告及編號刻印之拓印</b>未滿3公噸移動式起重機附加載人吊掛搭乘設備時適用，是載人吊車特有的文件。</span></label></li>
-      <li><label><input type="checkbox"><span><b>檢查規費</b>支票或匯票抬頭寫「勞動部職業安全衛生署」。</span></label></li>
+      <li><label><input type="checkbox"><span><b>檢查規費</b><strong class="hl">不用和申請書一起寄，審查通過後依通知繳納。</strong>支票或匯票抬頭寫「勞動部職業安全衛生署」。</span></label></li>
     </ul>
     <a class="btn" href="#download">下載表單</a>
   </div>
@@ -348,6 +349,7 @@
       <h2>檢查費</h2>
       <p class="price"><strong>2,880</strong> 元／台</p>
       <p>既有移動式起重機檢查，吊升荷重未滿5公噸的費率。</p>
+      <p class="notice"><b>審查通過後才繳費</b>送件時不用附上，代行檢查機構審查通過後會通知繳費。</p>
       <p class="payee">匯票、支票抬頭<b>勞動部職業安全衛生署</b></p>
       <svg class="coins" viewBox="0 0 120 110" aria-hidden="true"><g stroke="#f09a00" stroke-width="4" fill="#ffe27a"><ellipse cx="60" cy="96" rx="34" ry="10"/><ellipse cx="60" cy="82" rx="34" ry="10"/><ellipse cx="60" cy="68" rx="34" ry="10"/><g class="coin"><circle cx="60" cy="30" r="20"/></g></g></svg>
     </div>

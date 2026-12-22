@@ -165,6 +165,10 @@ fieldset input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3
 .label{line-height:1.45}
 .label b{display:block;font-size:18px}
 .branch{display:inline-block;margin-top:6px;padding:2px 12px;border-radius:99px;background:#ffd0c4;font-size:15px}
+.branch.pay{background:var(--coral);color:#fff;font-weight:700}
+.notice{margin:14px 0 0;padding:12px 18px;border-left:6px solid var(--coral);border-radius:12px;background:#fff;font-size:17px}
+.notice b{display:block;color:#c5300f;font-size:20px}
+.hl{color:#c5300f}
 .flow>li:not(:last-child) .node::before{content:"";position:absolute;z-index:1;top:72px;left:calc(50% + 64px);width:calc(100% - 138px);height:5px;border-radius:3px;background:var(--cyan)}
 .flow>li:not(:last-child) .node::after{content:"";position:absolute;z-index:1;top:65px;left:calc(150% - 80px);border:solid transparent;border-width:9.5px 0 9.5px 14px;border-left-color:var(--cyan)}
 .detail{grid-column:1/-1;grid-row:2;background:var(--p-sun);border-radius:28px;padding:30px 36px}
