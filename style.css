@@ -342,10 +342,26 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media (max-width:420px){.kinds{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.print-btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;font-weight:700;padding:7px 14px;border:2px solid var(--blue);border-radius:99px;background:#fff;color:var(--blue);cursor:pointer;white-space:nowrap}
+.print-btn svg{width:18px;height:18px}
+.print-btn:hover{background:var(--blue);color:#fff}
+.print-head,.print-foot{display:none}
 @media print{
-  body{font-size:12pt}
-  main>section:not(#docs),.top,footer,.track,.docs-tools button,.docs-head p:not(.count),.skip,#docs>.wrap>.btn{display:none}
-  section{padding:0}
-  .docs label{padding:4px 0}
+  @page{size:A4;margin:14mm 16mm}
+  body{font-size:11pt;color:#000;background:#fff}
+  main>section:not(#docs),.top,footer,.track,.docs-head,.skip,#docs>.wrap>.btn{display:none!important}
+  section,#docs{padding:0;background:#fff}
+  .wrap{max-width:none;padding:0}
+  .print-head{display:block;margin-bottom:10pt}
+  .print-head h2{font-size:16pt;margin:0 0 8pt;color:#000}
+  .print-fields{display:flex;gap:14pt;margin:0;font-size:10.5pt}
+  .print-fields span{flex:1;border-bottom:1px solid #000;padding-bottom:12pt}
+  .print-fields span:last-child{flex:.6}
+  .print-foot{display:block;margin-top:10pt;font-size:9pt;color:#444}
+  .docs{gap:0;border-top:1.5px solid #000}
+  .docs label,.docs li:has(:checked) label,.docs .key label{background:none;border-radius:0;padding:7pt 2pt;gap:10pt;border-bottom:1px solid #999}
+  .docs input{width:14pt;height:14pt;margin-top:1pt}
+  .docs a{color:inherit;text-decoration:none}
+  .hl{color:#000;font-weight:700}
   .docs li{break-inside:avoid}
 }
