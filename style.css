@@ -345,7 +345,7 @@ body:has(dialog[open]){overflow:hidden}
 .print-btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;font-weight:700;padding:7px 14px;border:2px solid var(--blue);border-radius:99px;background:#fff;color:var(--blue);cursor:pointer;white-space:nowrap}
 .print-btn svg{width:18px;height:18px}
 .print-btn:hover{background:var(--blue);color:#fff}
-.print-head,.print-foot{display:none}
+.print-head,.print-foot,.print-offices{display:none}
 @media print{
   @page{size:A4;margin:14mm 16mm}
   body{font-size:11pt;color:#000;background:#fff}
@@ -357,9 +357,18 @@ body:has(dialog[open]){overflow:hidden}
   .print-fields{display:flex;gap:14pt;margin:0;font-size:10.5pt}
   .print-fields span{flex:1;border-bottom:1px solid #000;padding-bottom:12pt}
   .print-fields span:last-child{flex:.6}
-  .print-foot{display:block;margin-top:10pt;font-size:9pt;color:#444}
+  .print-foot{display:block;margin-top:6pt;font-size:8.5pt;color:#444}
+  .print-offices{display:block;margin-top:10pt}
+  .print-offices h3{font-size:11.5pt;margin:0 0 4pt;color:#000}
+  .print-offices ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid #000;border-bottom:1px solid #999}
+  .print-offices label{display:flex;gap:6pt;padding:5pt 6pt 5pt 2pt;font-size:9pt;line-height:1.45}
+  .print-offices li+li{border-left:1px solid #999}
+  .print-offices li+li label{padding-left:6pt}
+  .print-offices input{flex:none;width:12pt;height:12pt;margin:1pt 0 0;accent-color:#1b8a48}
+  .print-offices b{display:block;font-size:10pt}
+  .print-offices small{font-size:8.5pt;color:#444}
   .docs{gap:0;border-top:1.5px solid #000}
-  .docs label,.docs li:has(:checked) label,.docs .key label{background:none;border-radius:0;padding:7pt 2pt;gap:10pt;border-bottom:1px solid #999}
+  .docs label,.docs li:has(:checked) label,.docs .key label{background:none;border-radius:0;padding:5pt 2pt;gap:10pt;border-bottom:1px solid #999;line-height:1.5}
   .docs input{width:14pt;height:14pt;margin-top:1pt}
   .docs a{color:inherit;text-decoration:none}
   .hl{color:#000;font-weight:700}

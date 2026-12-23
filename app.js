@@ -226,6 +226,7 @@
       a.classList.toggle('on', on);
       if (on) $('#picked').textContent = `請洽${a.querySelector('h3').textContent}`;
     });
+    $$('.print-offices input').forEach((b) => { b.checked = b.dataset.office === id; });
   };
   select.addEventListener('change', pick);
   pick();
